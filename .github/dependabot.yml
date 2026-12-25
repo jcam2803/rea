@@ -2,8 +2,7 @@ version: 2
 updates:
   - package-ecosystem: npm
     directories:
-      - /
-      - /scripts/verify-tools/skills
+      - /**
     schedule:
       interval: weekly
     cooldown:
@@ -18,6 +17,7 @@ updates:
           - minor
           - patch
 
+        group-by: dependency-name
   - package-ecosystem: pip
     directories:
       - /scripts/verify/advertised-schemas
@@ -88,28 +88,6 @@ updates:
           - patch
     cooldown:
       default-days: 7
-    commit-message:
-      prefix: chore
-      include: scope
-  - package-ecosystem: npm
-    directories:
-      - /**
-    schedule:
-      interval: weekly
-    open-pull-requests-limit: 5
-    groups:
-      minor-and-patch:
-        patterns:
-          - '*'
-        update-types:
-          - minor
-          - patch
-        group-by: dependency-name
-    cooldown:
-      default-days: 7
-      semver-major-days: 30
-      semver-minor-days: 7
-      semver-patch-days: 3
     commit-message:
       prefix: chore
       include: scope
