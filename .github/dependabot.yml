@@ -9,6 +9,9 @@ updates:
     cooldown:
       default-days: 7
     open-pull-requests-limit: 5
+    commit-message:
+      prefix: chore
+      include: scope
     groups:
       npm-minor-and-patch:
         update-types:
@@ -16,11 +19,29 @@ updates:
           - patch
 
   - package-ecosystem: pip
-    directory: /website
+    directories:
+      - /scripts/verify/advertised-schemas
+      - /website
     schedule:
       interval: weekly
     open-pull-requests-limit: 5
 
+    groups:
+      minor-and-patch:
+        patterns:
+          - '*'
+        update-types:
+          - minor
+          - patch
+        group-by: dependency-name
+    cooldown:
+      default-days: 7
+      semver-major-days: 30
+      semver-minor-days: 7
+      semver-patch-days: 3
+    commit-message:
+      prefix: chore
+      include: scope
   - package-ecosystem: github-actions
     directory: /
     schedule:
@@ -31,3 +52,87 @@ updates:
         update-types:
           - minor
           - patch
+    cooldown:
+      default-days: 7
+    commit-message:
+      prefix: chore
+      include: scope
+  - package-ecosystem: gitsubmodule
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5
+    groups:
+      minor-and-patch:
+        patterns:
+          - '*'
+        update-types:
+          - minor
+          - patch
+    cooldown:
+      default-days: 7
+    commit-message:
+      prefix: chore
+      include: scope
+  - package-ecosystem: nix
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5
+    groups:
+      minor-and-patch:
+        patterns:
+          - '*'
+        update-types:
+          - minor
+          - patch
+    cooldown:
+      default-days: 7
+    commit-message:
+      prefix: chore
+      include: scope
+  - package-ecosystem: npm
+    directories:
+      - /**
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5
+    groups:
+      minor-and-patch:
+        patterns:
+          - '*'
+        update-types:
+          - minor
+          - patch
+        group-by: dependency-name
+    cooldown:
+      default-days: 7
+      semver-major-days: 30
+      semver-minor-days: 7
+      semver-patch-days: 3
+    commit-message:
+      prefix: chore
+      include: scope
+  - package-ecosystem: nuget
+    directories:
+      - /scripts/fixtures/dotnet-bundle
+      - /tests/fixtures/nativeaot
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5
+    groups:
+      minor-and-patch:
+        patterns:
+          - '*'
+        update-types:
+          - minor
+          - patch
+        group-by: dependency-name
+    cooldown:
+      default-days: 7
+      semver-major-days: 30
+      semver-minor-days: 7
+      semver-patch-days: 3
+    commit-message:
+      prefix: chore
+      include: scope
