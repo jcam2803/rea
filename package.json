@@ -418,7 +418,7 @@
     "cborg": "7.0.0",
     "cross-spawn": "8.0.0",
     "diff": "9.0.0",
-    "evmole": "0.10.1",
+    "evmole": "0.10.2",
     "graphql": "17.1.0",
     "har-schema": "2.0.0",
     "ignore": "7.0.17",
