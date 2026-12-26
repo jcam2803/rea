@@ -2,7 +2,7 @@ REA npm dependency inventory
 Prepared from the root package-lock.json; refresh this inventory when locked dependencies change.
 License identifiers are upstream lockfile declarations, not a legal assessment.
 Runtime includes transitive and optional platform packages; development includes build, test and website tooling.
-Locked package entries: 952; runtime: 195.
+Locked package entries: 939; runtime: 169.
 Full runtime copyright/license/NOTICE texts: npm-runtime-notices.txt.
 
 @algolia/abtesting@1.25.0 | development | MIT
@@ -200,16 +200,16 @@ Full runtime copyright/license/NOTICE texts: npm-runtime-notices.txt.
   Package: https://www.npmjs.com/package/@babel/traverse/v/8.1.2
   Archive: https://registry.npmjs.org/@babel/traverse/-/traverse-8.1.2.tgz
   Integrity: sha512-J8OoydypQO6HGgRYiiHPMj0iBfz2XpSm5hkmd0+OEHWgQFzYL8TEvYq2y4Gu8vxRCa7g06BilFZ0Imiye5jzzg==
-@babel/helper-string-parser@8.1.5 | runtime | MIT
+@babel/helper-string-parser@8.1.8 | runtime | MIT
   Lockfile path: node_modules/@babel/helper-string-parser
-  Package: https://www.npmjs.com/package/@babel/helper-string-parser/v/8.1.5
-  Archive: https://registry.npmjs.org/@babel/helper-string-parser/-/helper-string-parser-8.1.5.tgz
-  Integrity: sha512-Bum324sUteUXxK0d5sAEyeuXxevfBamn+SmZL6PCD9dn7qq7kjItMBIPl4Eh2lrg/Geuzncz/VSb4gAh5EmDVA==
-@babel/helper-validator-identifier@8.1.5 | runtime | MIT
+  Package: https://www.npmjs.com/package/@babel/helper-string-parser/v/8.1.8
+  Archive: https://registry.npmjs.org/@babel/helper-string-parser/-/helper-string-parser-8.1.8.tgz
+  Integrity: sha512-yChLiSYYpijYyl5NaJLhLMhO6gklmgKBG1BwibczlNPZ1U2PHMbv/y32xaHRabHOYVnicMkJdjRuXz0YrEXrjA==
+@babel/helper-validator-identifier@8.1.8 | runtime | MIT
   Lockfile path: node_modules/@babel/helper-validator-identifier
-  Package: https://www.npmjs.com/package/@babel/helper-validator-identifier/v/8.1.5
-  Archive: https://registry.npmjs.org/@babel/helper-validator-identifier/-/helper-validator-identifier-8.1.5.tgz
-  Integrity: sha512-NRlPW1cWEuh3BRjDsro0vFFjKyqRKP4Xkan1CDcYu5igr4mXgnQ3xjWRTBl7gXyEX3UUvZl1MBbPPdqsTvPflg==
+  Package: https://www.npmjs.com/package/@babel/helper-validator-identifier/v/8.1.8
+  Archive: https://registry.npmjs.org/@babel/helper-validator-identifier/-/helper-validator-identifier-8.1.8.tgz
+  Integrity: sha512-AsMTyD+ItvJOXOuGcAWztopWLgcJ1lm8EJzuaPLRF73jsQoQav09idG8ytLXKVixDZuaaU/x0Udp8+c9ixlj9w==
 @babel/helper-validator-option@8.0.0 | development | MIT
   Lockfile path: node_modules/@babel/helper-validator-option
   Package: https://www.npmjs.com/package/@babel/helper-validator-option/v/8.0.0
@@ -220,11 +220,16 @@ Full runtime copyright/license/NOTICE texts: npm-runtime-notices.txt.
   Package: https://www.npmjs.com/package/@babel/helpers/v/8.1.2
   Archive: https://registry.npmjs.org/@babel/helpers/-/helpers-8.1.2.tgz
   Integrity: sha512-BmtiG8H9OUWSTFOgl9jtPYmfDi6uc21Pf4GUxkgGoZnzMIzpDnhkl5gsGJW6wb1jmKCyU565F8IYe5mwOTctfw==
-@babel/parser@8.1.5 | runtime | MIT
+@babel/parser@8.1.9 | runtime | MIT
   Lockfile path: node_modules/@babel/parser
-  Package: https://www.npmjs.com/package/@babel/parser/v/8.1.5
-  Archive: https://registry.npmjs.org/@babel/parser/-/parser-8.1.5.tgz
-  Integrity: sha512-pP3FUZPDnwLHcOIRwVV18efLXxgU/b8NeRTqV/MEzKVNS4L+YmYZCFZfhTK+bG5L0WXRzbPabt12PnmVo18GgQ==
+  Package: https://www.npmjs.com/package/@babel/parser/v/8.1.9
+  Archive: https://registry.npmjs.org/@babel/parser/-/parser-8.1.9.tgz
+  Integrity: sha512-TzWdWYNtpmAFzJ/CVivK0FpOSUuh0DpYrPYFPp7jFv3TzNEmPJwLDtPXLx/4owCcQPQTdvIFJDRIl6Xpf5fmXw==
+@babel/types@8.1.8 | runtime | MIT
+  Lockfile path: node_modules/@babel/parser/node_modules/@babel/types
+  Package: https://www.npmjs.com/package/@babel/types/v/8.1.8
+  Archive: https://registry.npmjs.org/@babel/types/-/types-8.1.8.tgz
+  Integrity: sha512-w3mTVpalNxUkJYefGAdlRZv+58cxy/DbyR1/78a98hZosWRkGxWGy4Kj4kuMxB0N25vOrKo26G1TU4N+43Loqw==
 @babel/plugin-proposal-decorators@8.0.2 | development | MIT
   Lockfile path: node_modules/@babel/plugin-proposal-decorators
   Package: https://www.npmjs.com/package/@babel/plugin-proposal-decorators/v/8.0.2
@@ -305,11 +310,11 @@ Full runtime copyright/license/NOTICE texts: npm-runtime-notices.txt.
   Package: https://www.npmjs.com/package/@babel/traverse/v/8.0.10
   Archive: https://registry.npmjs.org/@babel/traverse/-/traverse-8.0.10.tgz
   Integrity: sha512-t5DaGzMi9WlhMSFT2YavI8gl8yGihoQymSQUkIq9+MUh5tO3Vx9KHwr5gMCzeBdYkvs00xNvr18PxtQTRayucA==
-@babel/types@8.1.5 | runtime | MIT
+@babel/types@8.1.8 | runtime | MIT
   Lockfile path: node_modules/@babel/types
-  Package: https://www.npmjs.com/package/@babel/types/v/8.1.5
-  Archive: https://registry.npmjs.org/@babel/types/-/types-8.1.5.tgz
-  Integrity: sha512-mhkINmhKZEvtLntIA9t/ZT1x+1ESsywcPqoJz8gYfJLyn7R4MPiJrXTWb0u6dC0l3ztVmZTUirvs6GpIRq1StQ==
+  Package: https://www.npmjs.com/package/@babel/types/v/8.1.8
+  Archive: https://registry.npmjs.org/@babel/types/-/types-8.1.8.tgz
+  Integrity: sha512-w3mTVpalNxUkJYefGAdlRZv+58cxy/DbyR1/78a98hZosWRkGxWGy4Kj4kuMxB0N25vOrKo26G1TU4N+43Loqw==
 @bcoe/v8-coverage@1.0.2 | development | MIT
   Lockfile path: node_modules/@bcoe/v8-coverage
   Package: https://www.npmjs.com/package/@bcoe/v8-coverage/v/1.0.2
@@ -695,11 +700,11 @@ unist-util-visit-parents@3.1.1 | development | MIT
   Package: https://www.npmjs.com/package/@lydell/node-pty-win32-x64/v/1.1.0
   Archive: https://registry.npmjs.org/@lydell/node-pty-win32-x64/-/node-pty-win32-x64-1.1.0.tgz
   Integrity: sha512-3N56BZ+WDFnUMYRtsrr7Ky2mhWGl9xXcyqR6cexfuCqcz9RNWL+KoXRv/nZylY5dYaXkft4JaR1uVu+roiZDAw==
-@modelcontextprotocol/client@2.4.0 | runtime | Apache-2.0
+@modelcontextprotocol/client@2.6.0 | runtime | Apache-2.0
   Lockfile path: node_modules/@modelcontextprotocol/client
-  Package: https://www.npmjs.com/package/@modelcontextprotocol/client/v/2.4.0
-  Archive: https://registry.npmjs.org/@modelcontextprotocol/client/-/client-2.4.0.tgz
-  Integrity: sha512-LgrD2OphHuG12vfKFKz6SOnq7bKHQmhGJIAYdD+MZBn2npHEyry6uD8zvktodtl5CQM85MO0anUyD9JwmUmxww==
+  Package: https://www.npmjs.com/package/@modelcontextprotocol/client/v/2.6.0
+  Archive: https://registry.npmjs.org/@modelcontextprotocol/client/-/client-2.6.0.tgz
+  Integrity: sha512-I7lOxh0EitQQ8NkzuA7uQ5iF2adnJerxi0TVoLm5ARl7SnlrzpxeO6oH5QjedITWgndGT/j1gJJeUDLbqPOY3A==
 cross-spawn@7.1.2 | runtime | MIT
   Lockfile path: node_modules/@modelcontextprotocol/client/node_modules/cross-spawn
   Package: https://www.npmjs.com/package/cross-spawn/v/7.1.2
@@ -710,16 +715,16 @@ path-key@3.1.1 | runtime | MIT
   Package: https://www.npmjs.com/package/path-key/v/3.1.1
   Archive: https://registry.npmjs.org/path-key/-/path-key-3.1.1.tgz
   Integrity: sha512-ojmeN0qd+y0jszEtoY48r0Peq5dwMEkIlCOu6Q5f41lfkswXuKtYrhgoTpLnyIcHm24Uhqx+5Tqm2InSwLhE6Q==
-@modelcontextprotocol/core@2.4.0 | runtime | Apache-2.0
+@modelcontextprotocol/core@2.6.0 | runtime | Apache-2.0
   Lockfile path: node_modules/@modelcontextprotocol/core
-  Package: https://www.npmjs.com/package/@modelcontextprotocol/core/v/2.4.0
-  Archive: https://registry.npmjs.org/@modelcontextprotocol/core/-/core-2.4.0.tgz
-  Integrity: sha512-z8QBKqdfXLPzkLQuG4xp8hrVEMm1PZ1IgxMN2sMbJiFiAKOWXnAzogXn2W4aqIBlP1ea6U5yiqVquvUNM1Cj6Q==
-@modelcontextprotocol/server@2.4.0 | runtime | Apache-2.0
+  Package: https://www.npmjs.com/package/@modelcontextprotocol/core/v/2.6.0
+  Archive: https://registry.npmjs.org/@modelcontextprotocol/core/-/core-2.6.0.tgz
+  Integrity: sha512-FQ6rdYfD52Nn+wQCUYi+QpHNvFfiBobEcWyUYsWCo4gbmwHoaDwaTTjRQccRW7d4MtfQgdG1JlNlkGh5OzR5bA==
+@modelcontextprotocol/server@2.6.0 | runtime | Apache-2.0
   Lockfile path: node_modules/@modelcontextprotocol/server
-  Package: https://www.npmjs.com/package/@modelcontextprotocol/server/v/2.4.0
-  Archive: https://registry.npmjs.org/@modelcontextprotocol/server/-/server-2.4.0.tgz
-  Integrity: sha512-rgR9yxSaAJ+bcsi/XroT/S2AfPiIWloXAnrdfYSCms9ivVju0ishu/wW0J21Ho6+ZOR1r7RyeRbjiRuF87ix5Q==
+  Package: https://www.npmjs.com/package/@modelcontextprotocol/server/v/2.6.0
+  Archive: https://registry.npmjs.org/@modelcontextprotocol/server/-/server-2.6.0.tgz
+  Integrity: sha512-pNAHpwuJ7EhB70XxG3EQOiRSe7/LMA70OaHzK38xnoUaSl/tVxTlqE2OR3fHDcwJsPyS6wNqLMlT4pvWiG7iFg==
 @msgpack/msgpack@3.1.3 | runtime | ISC
   Lockfile path: node_modules/@msgpack/msgpack
   Package: https://www.npmjs.com/package/@msgpack/msgpack/v/3.1.3
@@ -885,6 +890,11 @@ path-key@3.1.1 | runtime | MIT
   Package: https://www.npmjs.com/package/@octokit/types/v/13.10.0
   Archive: https://registry.npmjs.org/@octokit/types/-/types-13.10.0.tgz
   Integrity: sha512-ifLaO34EbbPj0Xgro4G5lP5asESjwHracYJvVaPIyXMuiuXLlhic3S47cBdTb+jfODkTE5YtGCLt3Ay3+J97sA==
+@opentelemetry/api@1.9.1 | runtime | Apache-2.0
+  Lockfile path: node_modules/@opentelemetry/api
+  Package: https://www.npmjs.com/package/@opentelemetry/api/v/1.9.1
+  Archive: https://registry.npmjs.org/@opentelemetry/api/-/api-1.9.1.tgz
+  Integrity: sha512-gLyJlPHPZYdAk1JENA9LeHejZe1Ti77/pTeFm/nMXmQH/HFZlcS/O2XJB+L8fkbrNSqhdtlvjBVjxwUYanNH5Q==
 @oxc-parser/binding-android-arm-eabi@0.160.0 | development, optional | MIT
   Lockfile path: node_modules/@oxc-parser/binding-android-arm-eabi
   Package: https://www.npmjs.com/package/@oxc-parser/binding-android-arm-eabi/v/0.160.0
@@ -2080,11 +2090,11 @@ magic-string@0.30.21 | development | MIT
   Package: https://www.npmjs.com/package/@xterm/headless/v/6.0.0
   Archive: https://registry.npmjs.org/@xterm/headless/-/headless-6.0.0.tgz
   Integrity: sha512-5Yj1QINYCyzrZtf8OFIHi47iQtI+0qYFPHmouEfG8dHNxbZ9Tb9YGSuLcsEwj9Z+OL75GJqPyJbyoFer80a2Hw==
-@zip.js/zip.js@2.25.1 | runtime | BSD-3-Clause
+@zip.js/zip.js@2.27.0 | runtime | BSD-3-Clause
   Lockfile path: node_modules/@zip.js/zip.js
-  Package: https://www.npmjs.com/package/@zip.js/zip.js/v/2.25.1
-  Archive: https://registry.npmjs.org/@zip.js/zip.js/-/zip.js-2.25.1.tgz
-  Integrity: sha512-/ZRBU5LNmnmj/4SGnvSmYe5UMavqeOg4MvfoMhAr0CRQGpRITwOJ8QD+9ppCIEkuzXJVDz0pIc8ZHCXoKCio1Q==
+  Package: https://www.npmjs.com/package/@zip.js/zip.js/v/2.27.0
+  Archive: https://registry.npmjs.org/@zip.js/zip.js/-/zip.js-2.27.0.tgz
+  Integrity: sha512-l+MBRJNN6a4wt2sVc/8Hl9kh/RqI2N9XZ1YxjB9o9OoJR8dTQpLITZrxYWfBe3cTYAIPhhe7rGLtcv/0A02LPg==
 agent-base@7.1.4 | development | MIT
   Lockfile path: node_modules/agent-base
   Package: https://www.npmjs.com/package/agent-base/v/7.1.4
@@ -2155,11 +2165,6 @@ atomic-sleep@1.0.0 | runtime | MIT
   Package: https://www.npmjs.com/package/atomic-sleep/v/1.0.0
   Archive: https://registry.npmjs.org/atomic-sleep/-/atomic-sleep-1.0.0.tgz
   Integrity: sha512-kNOjDqAh7px0XWNI+4QbzoiR/nTkHAWNud2uvnJquD1/x5a7EQZMJT0AczqK0Qn67oY/TTQ1LbUKajZpp3I9tQ==
-available-typed-arrays@1.0.7 | runtime | MIT
-  Lockfile path: node_modules/available-typed-arrays
-  Package: https://www.npmjs.com/package/available-typed-arrays/v/1.0.7
-  Archive: https://registry.npmjs.org/available-typed-arrays/-/available-typed-arrays-1.0.7.tgz
-  Integrity: sha512-wvUjBtSGN7+7SjNpq/9M2Tg350UZD3q62IFZLbRAR1bSMlCo1ZaeW+BJ+D090e4hIIZLBcTDWe4Mh4jvUDajzQ==
 balanced-match@4.0.4 | runtime | MIT
   Lockfile path: node_modules/balanced-match
   Package: https://www.npmjs.com/package/balanced-match/v/4.0.4
@@ -2220,17 +2225,12 @@ browserslist@4.29.6 | development | MIT
   Package: https://www.npmjs.com/package/browserslist/v/4.29.6
   Archive: https://registry.npmjs.org/browserslist/-/browserslist-4.29.6.tgz
   Integrity: sha512-CmVVIQ3RVc5HxYEc9X84GvxK/C8C1wH8TlKAiO7uTxF8PDwt7r8t9Qk3J9NkMOVzX5O/HbLv3yzxZg9HPrnI9w==
-call-bind@1.0.9 | runtime | MIT
-  Lockfile path: node_modules/call-bind
-  Package: https://www.npmjs.com/package/call-bind/v/1.0.9
-  Archive: https://registry.npmjs.org/call-bind/-/call-bind-1.0.9.tgz
-  Integrity: sha512-a/hy+pNsFUTR+Iz8TCJvXudKVLAnz/DyeSUo10I5yvFDQJBFU2s9uqQpoSrJlroHUKoKqzg+epxyP9lqFdzfBQ==
-call-bind-apply-helpers@1.0.2 | runtime | MIT
+call-bind-apply-helpers@1.0.2 | development | MIT
   Lockfile path: node_modules/call-bind-apply-helpers
   Package: https://www.npmjs.com/package/call-bind-apply-helpers/v/1.0.2
   Archive: https://registry.npmjs.org/call-bind-apply-helpers/-/call-bind-apply-helpers-1.0.2.tgz
   Integrity: sha512-Sp1ablJ0ivDkSzjcaJdxEunN5/XvksFJ2sMBFfq6x0ryhQV/2b/KwFe21cMpmHtPOSij8K99/wSfoEuTObmuMQ==
-call-bound@1.0.4 | runtime | MIT
+call-bound@1.0.4 | development | MIT
   Lockfile path: node_modules/call-bound
   Package: https://www.npmjs.com/package/call-bound/v/1.0.4
   Archive: https://registry.npmjs.org/call-bound/-/call-bound-1.0.4.tgz
@@ -2255,11 +2255,11 @@ canonicalize@5.1.0 | runtime | Apache-2.0
   Package: https://www.npmjs.com/package/canonicalize/v/5.1.0
   Archive: https://registry.npmjs.org/canonicalize/-/canonicalize-5.1.0.tgz
   Integrity: sha512-bab9+WefZljqQ8jT0qRwVmTyzAUU63K97QIQD3agynIBrb6sa5M2eAy8Hv8K3p4V9+ONVYZKtGYl4Dg+/5Gumw==
-cborg@7.0.0 | runtime | Apache-2.0
+cborg@7.0.1 | runtime | Apache-2.0
   Lockfile path: node_modules/cborg
-  Package: https://www.npmjs.com/package/cborg/v/7.0.0
-  Archive: https://registry.npmjs.org/cborg/-/cborg-7.0.0.tgz
-  Integrity: sha512-YYXJ+ozY26INm46oz2P+iOww/LhrfgPz2CuHaskDcitt0rKyh6LlWhNCfMlxxcdD+k7m0TspkRvcPPXAGYzZ8w==
+  Package: https://www.npmjs.com/package/cborg/v/7.0.1
+  Archive: https://registry.npmjs.org/cborg/-/cborg-7.0.1.tgz
+  Integrity: sha512-R4sMyRyL6ks4QsQBE4KD+NJFavdZO6zGLxJKxZuodUbzdv6PY492rUSMS8nMobEByDqS+geDCNGIGbaWvHEK3A==
 ccount@2.0.1 | development | MIT
   Lockfile path: node_modules/ccount
   Package: https://www.npmjs.com/package/ccount/v/2.0.1
@@ -2455,11 +2455,6 @@ deep-extend@0.6.0 | runtime, optional | MIT
   Package: https://www.npmjs.com/package/deep-extend/v/0.6.0
   Archive: https://registry.npmjs.org/deep-extend/-/deep-extend-0.6.0.tgz
   Integrity: sha512-LOHxIOaPYdHlJRtCQfDIVZtfw/ufM8+rVj649RIHzcm/vGwQRXFt6OPqIFWsm2XEMrNIEtWR64sY1LEKD2vAOA==
-define-data-property@1.1.4 | runtime | MIT
-  Lockfile path: node_modules/define-data-property
-  Package: https://www.npmjs.com/package/define-data-property/v/1.1.4
-  Archive: https://registry.npmjs.org/define-data-property/-/define-data-property-1.1.4.tgz
-  Integrity: sha512-rBMvIzlpA8v6E+SJZoo++HAYqsLrkg7MSfIinMPFhmkorw7X+dOXVJQs+QT69zGkzMyfDnIMN2Wid1+NbL3T+A==
 deprecation@2.3.1 | development | ISC
   Lockfile path: node_modules/deprecation
   Package: https://www.npmjs.com/package/deprecation/v/2.3.1
@@ -2535,7 +2530,7 @@ dot-prop@5.3.0 | development | MIT
   Package: https://www.npmjs.com/package/dot-prop/v/5.3.0
   Archive: https://registry.npmjs.org/dot-prop/-/dot-prop-5.3.0.tgz
   Integrity: sha512-QM8q3zDe58hqUqjraQOmzZ1LIH9SWQJTlEKCH4kJ2oQvLZk7RbQXvtDM2XEq3fwkV9CCvvH4LA0AV+ogFsBM2Q==
-dunder-proto@1.0.1 | runtime | MIT
+dunder-proto@1.0.1 | development | MIT
   Lockfile path: node_modules/dunder-proto
   Package: https://www.npmjs.com/package/dunder-proto/v/1.0.1
   Archive: https://registry.npmjs.org/dunder-proto/-/dunder-proto-1.0.1.tgz
@@ -2580,12 +2575,12 @@ error-ex@1.3.4 | development | MIT
   Package: https://www.npmjs.com/package/error-ex/v/1.3.4
   Archive: https://registry.npmjs.org/error-ex/-/error-ex-1.3.4.tgz
   Integrity: sha512-sqQamAnR14VgCr1A618A3sGrygcpK+HEbenA/HiEAkkUwcZIIB/tgWqHFxWgOyDh4nB4JCRimh79dR5Ywc9MDQ==
-es-define-property@1.0.1 | runtime | MIT
+es-define-property@1.0.1 | development | MIT
   Lockfile path: node_modules/es-define-property
   Package: https://www.npmjs.com/package/es-define-property/v/1.0.1
   Archive: https://registry.npmjs.org/es-define-property/-/es-define-property-1.0.1.tgz
   Integrity: sha512-e3nRfgfUZ4rNGL232gUgX06QNyyez04KdjFrF+LTRoOXmrOgFKDg4BCdsjW8EnT69eqdYGmRpJwiPVYNrCaW3g==
-es-errors@1.3.0 | runtime | MIT
+es-errors@1.3.0 | development | MIT
   Lockfile path: node_modules/es-errors
   Package: https://www.npmjs.com/package/es-errors/v/1.3.0
   Archive: https://registry.npmjs.org/es-errors/-/es-errors-1.3.0.tgz
@@ -2595,7 +2590,7 @@ es-module-lexer@2.3.2 | development | MIT
   Package: https://www.npmjs.com/package/es-module-lexer/v/2.3.2
   Archive: https://registry.npmjs.org/es-module-lexer/-/es-module-lexer-2.3.2.tgz
   Integrity: sha512-poHGpORABojJJucnV9KbOavETW8lBVnphkW77ER5/BQ5Fz7oXSoCNek7IH3vR5nRjdsEz926ibFYX8KtLQmdyw==
-es-object-atoms@1.1.2 | runtime | MIT
+es-object-atoms@1.1.2 | development | MIT
   Lockfile path: node_modules/es-object-atoms
   Package: https://www.npmjs.com/package/es-object-atoms/v/1.1.2
   Archive: https://registry.npmjs.org/es-object-atoms/-/es-object-atoms-1.1.2.tgz
@@ -2630,11 +2625,11 @@ eventsource-parser@3.1.0 | runtime | MIT
   Package: https://www.npmjs.com/package/eventsource-parser/v/3.1.0
   Archive: https://registry.npmjs.org/eventsource-parser/-/eventsource-parser-3.1.0.tgz
   Integrity: sha512-kJezFj9YFAMLeORyi7aCLxLbD5/qWMQnoMVlVPyHIll7lgRJCc3JVln9Vgl9nwQi0YkMnhdGTMNn7CkRRAptMg==
-evmole@0.10.1 | runtime | MIT
+evmole@0.10.2 | runtime | MIT
   Lockfile path: node_modules/evmole
-  Package: https://www.npmjs.com/package/evmole/v/0.10.1
-  Archive: https://registry.npmjs.org/evmole/-/evmole-0.10.1.tgz
-  Integrity: sha512-kSN/g/Wi4vXNJPV7jgV1TrKSFKCJuaNiBs2rvCDv5+mzRaHkM7inImkRhqQKHdLx41TCIsWKzAaDihVMf06iTg==
+  Package: https://www.npmjs.com/package/evmole/v/0.10.2
+  Archive: https://registry.npmjs.org/evmole/-/evmole-0.10.2.tgz
+  Integrity: sha512-DpA0O+Q0fER6WrRtr2ub6h1OKeqDNU/KvL/b/gqwivjWu4f4tOXE6w6JW3eDiKHSZcGjJBJtkHzm2C/rRl7Ruw==
 execa@9.6.1 | development | MIT
   Lockfile path: node_modules/execa
   Package: https://www.npmjs.com/package/execa/v/9.6.1
@@ -2725,11 +2720,6 @@ focus-trap@7.8.0 | development | MIT
   Package: https://www.npmjs.com/package/focus-trap/v/7.8.0
   Archive: https://registry.npmjs.org/focus-trap/-/focus-trap-7.8.0.tgz
   Integrity: sha512-/yNdlIkpWbM0ptxno3ONTuf+2g318kh2ez3KSeZN5dZ8YC6AAmgeWz+GasYYiBJPFaYcSAPeu4GfhUaChzIJXA==
-for-each@0.3.5 | runtime | MIT
-  Lockfile path: node_modules/for-each
-  Package: https://www.npmjs.com/package/for-each/v/0.3.5
-  Archive: https://registry.npmjs.org/for-each/-/for-each-0.3.5.tgz
-  Integrity: sha512-dKx12eRCVIzqCxFGplyFKJMPvLEWgmNtUrpTiJIR5u97zEhRG8ySrtboPHZXx7daLxQVrl643cTzbab2tkQjxg==
 formatly@0.12.3 | development | MIT
   Lockfile path: node_modules/formatly
   Package: https://www.npmjs.com/package/formatly/v/0.12.3
@@ -2750,7 +2740,7 @@ fsevents@2.3.3 | development, optional | MIT
   Package: https://www.npmjs.com/package/fsevents/v/2.3.3
   Archive: https://registry.npmjs.org/fsevents/-/fsevents-2.3.3.tgz
   Integrity: sha512-5xoDfX+fL7faATnagmWPpbFtwh/R77WmMMqqHGS65C3vvB0YHrgF+B1YmZ3441tMj5n63k0212XNoJwzlhffQw==
-function-bind@1.1.2 | runtime | MIT
+function-bind@1.1.2 | development | MIT
   Lockfile path: node_modules/function-bind
   Package: https://www.npmjs.com/package/function-bind/v/1.1.2
   Archive: https://registry.npmjs.org/function-bind/-/function-bind-1.1.2.tgz
@@ -2765,12 +2755,12 @@ get-caller-file@2.0.5 | development | ISC
   Package: https://www.npmjs.com/package/get-caller-file/v/2.0.5
   Archive: https://registry.npmjs.org/get-caller-file/-/get-caller-file-2.0.5.tgz
   Integrity: sha512-DyFP3BM/3YHTQOCUL/w0OZHR0lpKeGrxotcHWcqNEdnltqFwXVfhEBQ94eIo34AfQpo0rGki4cyIiftY06h2Fg==
-get-intrinsic@1.3.0 | runtime | MIT
+get-intrinsic@1.3.0 | development | MIT
   Lockfile path: node_modules/get-intrinsic
   Package: https://www.npmjs.com/package/get-intrinsic/v/1.3.0
   Archive: https://registry.npmjs.org/get-intrinsic/-/get-intrinsic-1.3.0.tgz
   Integrity: sha512-9fSjSaos/fRIVIp+xSJlE6lfwhES7LNtKaCBIamHsjr2na1BiABJPo0mOjjz8GJDURarmCPGqaiVg5mfjb98CQ==
-get-proto@1.0.1 | runtime | MIT
+get-proto@1.0.1 | development | MIT
   Lockfile path: node_modules/get-proto
   Package: https://www.npmjs.com/package/get-proto/v/1.0.1
   Archive: https://registry.npmjs.org/get-proto/-/get-proto-1.0.1.tgz
@@ -2800,7 +2790,7 @@ globster@1.0.1 | development | ISC
   Package: https://www.npmjs.com/package/globster/v/1.0.1
   Archive: https://registry.npmjs.org/globster/-/globster-1.0.1.tgz
   Integrity: sha512-vQKXkjX2W/gG5tm4ONpQTQe/7kDnij4Zb7M+QD7px80jVo9xZLwep2jz3UuYvY18WrsJkzKPGafp1nvwshe/0w==
-gopd@1.2.0 | runtime | MIT
+gopd@1.2.0 | development | MIT
   Lockfile path: node_modules/gopd
   Package: https://www.npmjs.com/package/gopd/v/1.2.0
   Archive: https://registry.npmjs.org/gopd/-/gopd-1.2.0.tgz
@@ -2835,22 +2825,12 @@ has-flag@4.0.0 | development | MIT
   Package: https://www.npmjs.com/package/has-flag/v/4.0.0
   Archive: https://registry.npmjs.org/has-flag/-/has-flag-4.0.0.tgz
   Integrity: sha512-EykJT/Q1KjTWctppgIAgfSO0tKVuZUjhgMr17kqTumMl6Afv3EISleU7qZUzoXDFTAHTDC4NOoG/ZxU3EvlMPQ==
-has-property-descriptors@1.0.2 | runtime | MIT
-  Lockfile path: node_modules/has-property-descriptors
-  Package: https://www.npmjs.com/package/has-property-descriptors/v/1.0.2
-  Archive: https://registry.npmjs.org/has-property-descriptors/-/has-property-descriptors-1.0.2.tgz
-  Integrity: sha512-55JNKuIW+vq4Ke1BjOTjM2YctQIvCT7GFzHwmfZPGo5wnrgkid0YQtnAleFSqumZm4az3n2BS+erby5ipJdgrg==
-has-symbols@1.1.0 | runtime | MIT
+has-symbols@1.1.0 | development | MIT
   Lockfile path: node_modules/has-symbols
   Package: https://www.npmjs.com/package/has-symbols/v/1.1.0
   Archive: https://registry.npmjs.org/has-symbols/-/has-symbols-1.1.0.tgz
   Integrity: sha512-1cDNdwJ2Jaohmb3sg4OmKaMBwuC48sYni5HUw2DvsC8LjGTLK9h+eb1X6RyuOHe4hT0ULCW68iomhjUoKUqlPQ==
-has-tostringtag@1.0.2 | runtime | MIT
-  Lockfile path: node_modules/has-tostringtag
-  Package: https://www.npmjs.com/package/has-tostringtag/v/1.0.2
-  Archive: https://registry.npmjs.org/has-tostringtag/-/has-tostringtag-1.0.2.tgz
-  Integrity: sha512-NqADB8VjPFLM2V0VvHUewwwsw0ZWBaIdgo+ieHtK3hasLz4qeCRjYcqfB6AQrBggRKppKF8L52/VqdVsO47Dlw==
-hasown@2.0.4 | runtime | MIT
+hasown@2.0.4 | development | MIT
   Lockfile path: node_modules/hasown
   Package: https://www.npmjs.com/package/hasown/v/2.0.4
   Archive: https://registry.npmjs.org/hasown/-/hasown-2.0.4.tgz
@@ -2915,11 +2895,11 @@ ieee754@1.2.1 | runtime, optional | BSD-3-Clause
   Package: https://www.npmjs.com/package/ieee754/v/1.2.1
   Archive: https://registry.npmjs.org/ieee754/-/ieee754-1.2.1.tgz
   Integrity: sha512-dcyqhDvX1C46lXZcVqCpK+FtMRQVdIMN6/Df5js2zouUsqG7I6sFxitIC+7KYK29KdXOLHdu9zL4sFnoVQnqaA==
-ignore@7.0.17 | runtime | MIT
+ignore@7.0.18 | runtime | MIT
   Lockfile path: node_modules/ignore
-  Package: https://www.npmjs.com/package/ignore/v/7.0.17
-  Archive: https://registry.npmjs.org/ignore/-/ignore-7.0.17.tgz
-  Integrity: sha512-0c3zcBRlWmcKhcIQWckzkYncJRv5HHB8O32wO/FcWL8DDXWDJgiEF6SX9ThbTv5h/eZ+xJK+VvDjjQ+cQJhp3Q==
+  Package: https://www.npmjs.com/package/ignore/v/7.0.18
+  Archive: https://registry.npmjs.org/ignore/-/ignore-7.0.18.tgz
+  Integrity: sha512-bI/oTzsM5+A0ZoAToYlhqkGAsbmxf8P2umUxhZXW12h2OzBYmy5BqRITFzd7FIzbS7fK15X4t6JmyzXgzdel+g==
 import-meta-resolve@4.2.0 | development | MIT
   Lockfile path: node_modules/import-meta-resolve
   Package: https://www.npmjs.com/package/import-meta-resolve/v/4.2.0
@@ -2945,11 +2925,6 @@ is-arrayish@0.2.1 | development | MIT
   Package: https://www.npmjs.com/package/is-arrayish/v/0.2.1
   Archive: https://registry.npmjs.org/is-arrayish/-/is-arrayish-0.2.1.tgz
   Integrity: sha512-zz06S8t0ozoDXMG+ube26zeCTNXcKIPJZJi8hBrF4idCLms4CG9QtK7qBl1boi5ODzFpjswb5JPmHCbMpjaYzg==
-is-callable@1.2.7 | runtime | MIT
-  Lockfile path: node_modules/is-callable
-  Package: https://www.npmjs.com/package/is-callable/v/1.2.7
-  Archive: https://registry.npmjs.org/is-callable/-/is-callable-1.2.7.tgz
-  Integrity: sha512-1BC0BVFhS/p0qtw6enp8e+8OD0UrK0oFLztSjNzhcKA3WDuJxxAPXzPuPtKkjEY9UUoEWlX/8fgKeu2S8i9JTA==
 is-core-module@2.17.0 | development | MIT
   Lockfile path: node_modules/is-core-module
   Package: https://www.npmjs.com/package/is-core-module/v/2.17.0
@@ -2970,31 +2945,21 @@ is-stream@4.0.1 | development | MIT
   Package: https://www.npmjs.com/package/is-stream/v/4.0.1
   Archive: https://registry.npmjs.org/is-stream/-/is-stream-4.0.1.tgz
   Integrity: sha512-Dnz92NInDqYckGEUJv689RbRiTSEHCQ7wOVeALbkOz999YpqT46yMRIGtSNl2iCL1waAZSx40+h59NV/EwzV/A==
-is-typed-array@1.1.15 | runtime | MIT
-  Lockfile path: node_modules/is-typed-array
-  Package: https://www.npmjs.com/package/is-typed-array/v/1.1.15
-  Archive: https://registry.npmjs.org/is-typed-array/-/is-typed-array-1.1.15.tgz
-  Integrity: sha512-p3EcsicXjit7SaskXHs1hA91QxgTw46Fv6EFKKGS5DRFLD8yKnohjF3hxoju94b/OcMZoQukzpPpBE9uLVKzgQ==
 is-unicode-supported@2.1.0 | development | MIT
   Lockfile path: node_modules/is-unicode-supported
   Package: https://www.npmjs.com/package/is-unicode-supported/v/2.1.0
   Archive: https://registry.npmjs.org/is-unicode-supported/-/is-unicode-supported-2.1.0.tgz
   Integrity: sha512-mE00Gnza5EEB3Ds0HfMyllZzbBrmLOX3vfWoj9A9PEnTfratQ/BcaJOuMhnkhjXvb2+FkY3VuHqtAGpTPmglFQ==
-isarray@2.0.5 | runtime | MIT
-  Lockfile path: node_modules/isarray
-  Package: https://www.npmjs.com/package/isarray/v/2.0.5
-  Archive: https://registry.npmjs.org/isarray/-/isarray-2.0.5.tgz
-  Integrity: sha512-xHjhDr3cNBK0BzdUJSPXZntQUx/mwMS5Rw4A7lPJ90XGAO6ISP/ePDNuo0vhqOZU+UD5JoodwCAAoZQd3FeAKw==
 isexe@2.0.0 | runtime | ISC
   Lockfile path: node_modules/isexe
   Package: https://www.npmjs.com/package/isexe/v/2.0.0
   Archive: https://registry.npmjs.org/isexe/-/isexe-2.0.0.tgz
   Integrity: sha512-RHxMLp9lnKHGHRng9QFhRCMbYAcVpn69smSGcq3f36xjgVVWThj4qqLbTLlq7Ssj8B+fIQ1EuCEGI2lKsyQeIw==
-isomorphic-git@1.45.3 | runtime | MIT
+isomorphic-git@1.45.14 | runtime | MIT
   Lockfile path: node_modules/isomorphic-git
-  Package: https://www.npmjs.com/package/isomorphic-git/v/1.45.3
-  Archive: https://registry.npmjs.org/isomorphic-git/-/isomorphic-git-1.45.3.tgz
-  Integrity: sha512-Zdp/46GW08Jehpi1UyWg4sWlG9P0hl6MsuU3a29tLa8Cu78sfLI5kky3dkdyluoPKIcctSAqh8vW4vw/RmNJ7Q==
+  Package: https://www.npmjs.com/package/isomorphic-git/v/1.45.14
+  Archive: https://registry.npmjs.org/isomorphic-git/-/isomorphic-git-1.45.14.tgz
+  Integrity: sha512-sQ8rQOXoJoP53GBW8uLHxO8E0SlwTV1OPtzMeH3kwPZjVGKoJWZwV5InMsM+ouuh5cRo7paT9frlUUbXPXQJVA==
 ignore@5.3.2 | runtime | MIT
   Lockfile path: node_modules/isomorphic-git/node_modules/ignore
   Package: https://www.npmjs.com/package/ignore/v/5.3.2
@@ -3290,7 +3255,7 @@ entities@8.1.0 | development | BSD-2-Clause
   Package: https://www.npmjs.com/package/entities/v/8.1.0
   Archive: https://registry.npmjs.org/entities/-/entities-8.1.0.tgz
   Integrity: sha512-kxL7msIffSuh9aaFAMD7rxAIuTRMAHMeBtgHW2yUdWw732ZNh4MehkF2gdjvtdmikkaIP9bFDDJOPlsvm7avrA==
-math-intrinsics@1.1.0 | runtime | MIT
+math-intrinsics@1.1.0 | development | MIT
   Lockfile path: node_modules/math-intrinsics
   Package: https://www.npmjs.com/package/math-intrinsics/v/1.1.0
   Archive: https://registry.npmjs.org/math-intrinsics/-/math-intrinsics-1.1.0.tgz
@@ -3675,21 +3640,16 @@ pkce-challenge@5.0.1 | runtime | MIT
   Package: https://www.npmjs.com/package/pkce-challenge/v/5.0.1
   Archive: https://registry.npmjs.org/pkce-challenge/-/pkce-challenge-5.0.1.tgz
   Integrity: sha512-wQ0b/W4Fr01qtpHlqSqspcj3EhBvimsdh0KlHhH8HRZnMsEa0ea2fTULOXOS9ccQr3om+GcGRk4e+isrZWV8qQ==
-playwright-core@1.65.2 | runtime | Apache-2.0
+playwright-core@1.66.1 | runtime | Apache-2.0
   Lockfile path: node_modules/playwright-core
-  Package: https://www.npmjs.com/package/playwright-core/v/1.65.2
-  Archive: https://registry.npmjs.org/playwright-core/-/playwright-core-1.65.2.tgz
-  Integrity: sha512-aHu9F46Mx5ha9iiB+VLZMUUtex3PBw4am9MHptc0IXaJhz++6YXsH96eEyThwCwMkIUiB8TdZcwXqnb3xKDzmA==
-plist@5.1.2 | runtime | MIT
+  Package: https://www.npmjs.com/package/playwright-core/v/1.66.1
+  Archive: https://registry.npmjs.org/playwright-core/-/playwright-core-1.66.1.tgz
+  Integrity: sha512-lP5efAl+gYWinAxY57w9Nmrx84KG5xTxwNkMp+wygEFVXHLLjSIoVqRqW0DgJlLcTdr4qOKjyiyMb3tLHxJBAg==
+plist@5.2.2 | runtime | MIT
   Lockfile path: node_modules/plist
-  Package: https://www.npmjs.com/package/plist/v/5.1.2
-  Archive: https://registry.npmjs.org/plist/-/plist-5.1.2.tgz
-  Integrity: sha512-sAsRKAzFGIdewBCE1IptS7Ncvi0JTjTkFrhjwjT6dDS+R3PIrSLosErSJCfpfnpJ1v5lRh7ZLQnERZnEiUDj/A==
-possible-typed-array-names@1.1.0 | runtime | MIT
-  Lockfile path: node_modules/possible-typed-array-names
-  Package: https://www.npmjs.com/package/possible-typed-array-names/v/1.1.0
-  Archive: https://registry.npmjs.org/possible-typed-array-names/-/possible-typed-array-names-1.1.0.tgz
-  Integrity: sha512-/+5VFTchJDoVj3bhoqi6UeymcD00DAwb1nJwamzPvHEszJ4FpF6SNNbUbOS8yI56qHzdV8eK0qEfOSiodkTdxg==
+  Package: https://www.npmjs.com/package/plist/v/5.2.2
+  Archive: https://registry.npmjs.org/plist/-/plist-5.2.2.tgz
+  Integrity: sha512-RbXXDtOw7DlOUi2yDP0b9TBF67AV1LHDp6uR6hCLxJ08WI4TKCt7PqcFNKtOWNG9t3la1CEZ6cn0GMcnYXFBaA==
 postcss@8.5.31 | development | MIT
   Lockfile path: node_modules/postcss
   Package: https://www.npmjs.com/package/postcss/v/8.5.31
@@ -3930,7 +3890,7 @@ rxjs@7.8.2 | development | Apache-2.0
   Package: https://www.npmjs.com/package/rxjs/v/7.8.2
   Archive: https://registry.npmjs.org/rxjs/-/rxjs-7.8.2.tgz
   Integrity: sha512-dhKf903U/PQZY6boNNtAGdWbG85WAbjT/1xYoZIC7FAY0yWapOBQVsVrDl58W86//e1VpMNBtRV4MaXfdMySFA==
-safe-buffer@5.2.1 | runtime | MIT
+safe-buffer@5.2.1 | runtime, optional | MIT
   Lockfile path: node_modules/safe-buffer
   Package: https://www.npmjs.com/package/safe-buffer/v/5.2.1
   Archive: https://registry.npmjs.org/safe-buffer/-/safe-buffer-5.2.1.tgz
@@ -3960,16 +3920,6 @@ semver@7.8.6 | runtime | ISC
   Package: https://www.npmjs.com/package/semver/v/7.8.6
   Archive: https://registry.npmjs.org/semver/-/semver-7.8.6.tgz
   Integrity: sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==
-set-function-length@1.2.2 | runtime | MIT
-  Lockfile path: node_modules/set-function-length
-  Package: https://www.npmjs.com/package/set-function-length/v/1.2.2
-  Archive: https://registry.npmjs.org/set-function-length/-/set-function-length-1.2.2.tgz
-  Integrity: sha512-pgRc4hJ4/sNjWCSS9AmnS40x3bNMDTknHgL5UaMBTMyJnU90EgWh1Rz+MC9eFu4BuN/UwZjKQuY/1v3rM7HMfg==
-sha.js@2.4.12 | runtime | (MIT AND BSD-3-Clause)
-  Lockfile path: node_modules/sha.js
-  Package: https://www.npmjs.com/package/sha.js/v/2.4.12
-  Archive: https://registry.npmjs.org/sha.js/-/sha.js-2.4.12.tgz
-  Integrity: sha512-8LzC5+bvI45BjpfXU8V5fdU2mfeKiQe1D1gIMn7XUlF3OTUrpdJpPPH4EMAnF0DsHHdSZqCdSss5qCmJKuiO3w==
 shebang-command@2.0.0 | runtime | MIT
   Lockfile path: node_modules/shebang-command
   Package: https://www.npmjs.com/package/shebang-command/v/2.0.0
@@ -4200,16 +4150,11 @@ tinyrainbow@3.2.0 | development | MIT
   Package: https://www.npmjs.com/package/tinyrainbow/v/3.2.0
   Archive: https://registry.npmjs.org/tinyrainbow/-/tinyrainbow-3.2.0.tgz
   Integrity: sha512-LgO3D9yZJjApUiuUfl9iFAwrtaX4+lok3wJIqttGoKCHlWUqHqbQpnxCf82L8FjgKsh4iGo78hqJwgL8F6To2A==
-to-buffer@1.2.2 | runtime | MIT
-  Lockfile path: node_modules/to-buffer
-  Package: https://www.npmjs.com/package/to-buffer/v/1.2.2
-  Archive: https://registry.npmjs.org/to-buffer/-/to-buffer-1.2.2.tgz
-  Integrity: sha512-db0E3UJjcFhpDhAF4tLo03oli3pwl3dbnzXOUIlRKrp+ldk/VUxzpWYZENsw2SZiuBjHAk7DfB0VU7NKdpb6sw==
-tokenx@2.3.0 | runtime | MIT
+tokenx@2.4.0 | runtime | MIT
   Lockfile path: node_modules/tokenx
-  Package: https://www.npmjs.com/package/tokenx/v/2.3.0
-  Archive: https://registry.npmjs.org/tokenx/-/tokenx-2.3.0.tgz
-  Integrity: sha512-0+P6WYAXoRWejUFJWjlTeAJF8pIokWI57rS/E04UM5iKmOqSdT/95/xZtPy72ZPOYTINF3dpmA3F1bqeTNe5fw==
+  Package: https://www.npmjs.com/package/tokenx/v/2.4.0
+  Archive: https://registry.npmjs.org/tokenx/-/tokenx-2.4.0.tgz
+  Integrity: sha512-5Sb4cg+dCGBW4/BukSgVmj0cnygV4xRWtiO2jfKiQLEqgMZ8eINcXop38Zli8/BAKmvuBsrviC06vlkBnY/xuA==
 tree-kill@1.2.2 | development | MIT
   Lockfile path: node_modules/tree-kill
   Package: https://www.npmjs.com/package/tree-kill/v/1.2.2
@@ -4260,11 +4205,6 @@ type-fest@3.13.1 | development | (MIT OR CC0-1.0)
   Package: https://www.npmjs.com/package/type-fest/v/3.13.1
   Archive: https://registry.npmjs.org/type-fest/-/type-fest-3.13.1.tgz
   Integrity: sha512-tLq3bSNx+xSpwvAJnzrK0Ep5CLNWjvFTOp71URMaAEWBfRb9nnJiBoUe0tF8bI4ZFO3omgBR6NvnbzVUT3Ly4g==
-typed-array-buffer@1.0.3 | runtime | MIT
-  Lockfile path: node_modules/typed-array-buffer
-  Package: https://www.npmjs.com/package/typed-array-buffer/v/1.0.3
-  Archive: https://registry.npmjs.org/typed-array-buffer/-/typed-array-buffer-1.0.3.tgz
-  Integrity: sha512-nAYYwfY3qnzX30IkA6AQZjVbtK6duGontcQm1WSG1MD94YLqK0515GNApXkoxKOWMusVssAHWLh9SeaoefYFGw==
 typed-inject@5.0.0 | development | Apache-2.0
   Lockfile path: node_modules/typed-inject
   Package: https://www.npmjs.com/package/typed-inject/v/5.0.0
@@ -4650,11 +4590,6 @@ which@2.0.2 | runtime | ISC
   Package: https://www.npmjs.com/package/which/v/2.0.2
   Archive: https://registry.npmjs.org/which/-/which-2.0.2.tgz
   Integrity: sha512-BLI3Tl1TW3Pvl70l3yq3Y64i+awpwXqsGBYWkkqMtnbXgrMD+yj7rhW0kuEDxzJaYXGjEW5ogapKNMEKNMjibA==
-which-typed-array@1.1.22 | runtime | MIT
-  Lockfile path: node_modules/which-typed-array
-  Package: https://www.npmjs.com/package/which-typed-array/v/1.1.22
-  Archive: https://registry.npmjs.org/which-typed-array/-/which-typed-array-1.1.22.tgz
-  Integrity: sha512-fvO4ExWMFsqyhG3AiPAObMuY1lxaqgYcxbc49CNdWDDECOJNgQyvsOWVwbZc+qf3rzRtxojBK+CMEv0Ld5CYpw==
 why-is-node-running@3.2.1 | development | MIT
   Lockfile path: node_modules/why-is-node-running
   Package: https://www.npmjs.com/package/why-is-node-running/v/3.2.1
@@ -4675,11 +4610,11 @@ write-file-atomic@8.0.0 | runtime | ISC
   Package: https://www.npmjs.com/package/write-file-atomic/v/8.0.0
   Archive: https://registry.npmjs.org/write-file-atomic/-/write-file-atomic-8.0.0.tgz
   Integrity: sha512-dYwyZredl67GyLLIHJnRM3h2PcOmN5SkcgC7eM5DPDEOEl6dLFqVrMg3F1Ea32usj4VSVZtd2H4MtKTNOf6nPg==
-ws@8.23.2 | runtime | MIT
+ws@8.23.4 | runtime | MIT
   Lockfile path: node_modules/ws
-  Package: https://www.npmjs.com/package/ws/v/8.23.2
-  Archive: https://registry.npmjs.org/ws/-/ws-8.23.2.tgz
-  Integrity: sha512-k8Zc7HsqpROHbKpQHKLrwhmxCjtQjinQaM0+9KTmMvwl+kKvLKS3DZWvJYcBVcc1bRX0lo9T0zgVwmmclQ9V7g==
+  Package: https://www.npmjs.com/package/ws/v/8.23.4
+  Archive: https://registry.npmjs.org/ws/-/ws-8.23.4.tgz
+  Integrity: sha512-fCvBW950sCPQdxt9hnxMvBNfEuoVX+yoX47AfFV1lrNkH2UVa51ek9M44MbNYqJ8yL6akB3JNdzSYGjeDv3DMw==
 xmlbuilder@15.1.1 | runtime | MIT
   Lockfile path: node_modules/xmlbuilder
   Package: https://www.npmjs.com/package/xmlbuilder/v/15.1.1
