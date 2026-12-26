@@ -6,7 +6,7 @@ export const PACKAGE_METADATA = {
   serverSdkVersion: "2.6.0",
   clientSdkVersion: "2.6.0",
   coreSdkVersion: "2.4.0",
-  evmoleVersion: "0.10.1",
+  evmoleVersion: "0.10.2",
   jsoncParserVersion: "3.3.1",
   losslessJsonVersion: "4.3.4",
   skillVersion: "64",
