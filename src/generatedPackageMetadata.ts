@@ -3,8 +3,8 @@ export const PACKAGE_METADATA = {
   name: "rea-agents",
   version: "7.1.0", // x-release-please-version
   pinnedNodeVersion: "24.24.0",
-  serverSdkVersion: "2.4.0",
-  clientSdkVersion: "2.4.0",
+  serverSdkVersion: "2.6.0",
+  clientSdkVersion: "2.6.0",
   coreSdkVersion: "2.4.0",
   evmoleVersion: "0.10.1",
   jsoncParserVersion: "3.3.1",
