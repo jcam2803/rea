@@ -31,17 +31,27 @@ without building the REA package.
 ```sh
 python3 -m venv website/.venv
 source website/.venv/bin/activate
+python3 -m pip install -r website/requirements-pillow.txt
 python3 -m pip install -r website/requirements.txt
 npm ci --omit=dev --ignore-scripts
 python3 scripts/website.py serve
 ```
 
+Pillow is built from the upstream fix commit listed in
+`website/requirements-pillow.txt` because the newest release, 13.0.0, still
+carries the ImageMath division/modulo overflow (GHSA-rr9w-vmjp-9cg9). Building
+it needs the JPEG and zlib headers: install `libjpeg-dev` and `zlib1g-dev` on
+Debian or Ubuntu (or `jpeg` and `zlib` with Homebrew). Once Pillow 13.1.0 is
+released, move it back into `website/requirements.in` and delete the pin.
+
 When changing a Python dependency, edit `website/requirements.in` and regenerate
-the hash-pinned lockfile used by the website workflows.
+the hash-pinned lockfile used by the website workflows. Pillow is excluded from
+that lockfile and installed from the pinned commit instead.
 
 ```sh
 uv pip compile --python-version 3.12 --universal --generate-hashes \
-  --only-binary :all: website/requirements.in -o website/requirements.txt
+  --only-binary :all: --overrides website/requirements-pillow.txt \
+  --no-emit-package pillow website/requirements.in -o website/requirements.txt
 ```
 
 Open <http://127.0.0.1:4173/>. Refresh the browser after editing a file.

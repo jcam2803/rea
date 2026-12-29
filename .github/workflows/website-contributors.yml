@@ -32,7 +32,9 @@ jobs:
         with:
           python-version: "3.12"
           cache: pip
-          cache-dependency-path: website/requirements.txt
+          cache-dependency-path: |
+            website/requirements.txt
+            website/requirements-pillow.txt
       - name: Set up Node.js for skill discovery and Worker checks
         uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
@@ -42,7 +44,8 @@ jobs:
         run: |
           npm ci --omit=dev --ignore-scripts
           sudo apt-get update
-          sudo apt-get install --no-install-recommends -y libcairo2 fonts-dejavu-core
+          sudo apt-get install --no-install-recommends -y libcairo2 fonts-dejavu-core libjpeg-dev zlib1g-dev
+          python3 -m pip install -r website/requirements-pillow.txt
           python3 -m pip install --require-hashes --only-binary=:all: -r website/requirements.txt
       - name: Refresh the contributor list
         env:

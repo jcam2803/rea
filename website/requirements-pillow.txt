@@ -1,0 +1,4 @@
+# Pillow 13.0.0 is the latest release and still carries the ImageMath division/modulo
+# overflow (GHSA-rr9w-vmjp-9cg9, fixed upstream by python-pillow/Pillow#10641). Pin the
+# fixed commit until Pillow 13.1.0 ships, then move it back into requirements.in.
+Pillow @ git+https://github.com/python-pillow/Pillow.git@f1d7ae17507a9131ee5f7599dd045a6ef4d40e08
